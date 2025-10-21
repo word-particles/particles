@@ -1,0 +1,2 @@
+# particles
+Main nuxt application
